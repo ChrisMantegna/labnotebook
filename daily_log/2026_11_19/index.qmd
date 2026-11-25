@@ -1,0 +1,38 @@
+---
+title: "1v1's"
+date: 2026-11-19
+categories: 
+writing_words: 175
+goal_progress:
+  quals: 1
+---
+
+## 302
+
+- Grading, grading and more grading
+- Prep for upcoming deliverables and working sessions next week
+
+## Steven Meeting
+
+- Built an [overview
+  agenda](https://chrismantegna.github.io/labnotebook/weeklya/2026_1119/)
+  to share with Steven since our meeting was dominantly progress
+  updates.
+- Confirmed reading list and the status of the reading lists and
+  expectations of my committee members.
+- Steven confirmed the reading list from 510 and the focus of my
+  preparation for his questions.
+  - I should be able to communicate my understanding of the epigenetic
+    mechanisms and their integration, molecular methods/ tools for
+    workflows related to epigenetics, and where the data comes from and
+    what we can do with it.
+  - An overview of the [Foundational
+    Knowledge](https://robertslab.github.io/tusk/framework/conceptual-framework.html)
+    and Skills exists in our lab website documents.
+
+## Julia Meeting
+
+- We caught up on current teaching and dissertation progress, discussed
+  some different framing for writing and higher-level problem solving,
+  and finally, we chatted through my dissertation timeline and
+  suggestions for planning and time management practices.

@@ -1,0 +1,31 @@
+---
+title: "Class and Reproductive Rabbit holes"
+date: 2026-11-23
+categories: 
+writing_words: 519
+goal_progress:
+---
+
+## 302
+
+- Held class, office hours and graded incoming assignments
+- Prep for upcoming Optional working session on 11.25 if students want
+  extra support
+
+## Reproductive Rabbit holes
+
+- I started today's co-working block with Kristin working through the
+  [2012](http://dx.doi.org/10.1016/j.steroids.2012.08.009) and
+  [2013](http://dx.doi.org/10.1016/j.steroids.2012.11.006) Scott papers.
+  I skimmed them when José assigned them, but today was the day to
+  really dig in.
+  - Both papers are reviews of the role of sex steroids in bivalves
+    spanning from 1970 - 2012.
+  - Part I focuses on the occurrence of sex steroids, the source of
+    those occurrences, and the biosynthesis that has to take place for
+    bivalves to attain, store, and possibly use those steroids.
+  - Part II focuses what the potential involvement of sex steroids in
+    bivalve reproduction.
+  - Together, both parts identify completed field and lab research,
+    assess the robustness of findings, and offer some future research
+    directions.

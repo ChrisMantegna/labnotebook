@@ -25,7 +25,7 @@ editor:
 1.  Committee status re: written exam
 2.  General Updates & November goal status
 
-### 1. Committee & Written Exam 
+### 1. Committee & Written Exam
 
 - Met with Dan on 11.3 to loop him in on the plan, my work, and just
   check-in

@@ -1,0 +1,48 @@
+---
+title: "Reading & 302 Prep"
+date: 2026-11-22
+categories: 
+writing_words: 601
+goal_progress:
+  quals: 1
+  teaching: 1
+---
+
+## Reading & Notes
+
+- Today's reading and synthesis note-taking started with the basics in
+  [Gosling's Marine
+  Mussels](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119293927).
+- I purposefully purchase this tome about a year ago and have been
+  grateful ever since.
+  - I started with reproduction - which endogenous and exogenous factors
+    influence and maintain reproductive states.
+  - Moved to a more process- specific note taking where my goal was to
+    breakdown the argument around the role of sex steroids in mussels
+    (or bivalves in general). Some of the high-level takeaways are:
+    - Progesterone, testosterone, estrone, androsterone,
+      androstenedione, 5⍺-dihydrotestosterone, 17𝛽-estradiol, and
+      3⍺-androstanediol have all been found in *M. edulis* tissues,
+      primarily in gonad (likely due to fat content).
+    - Progesterone and androsterone were found in the highest
+      concentrations, and those concentrations fluctuated with
+      seasonality and temporal place in the reproductive cycle.
+    - No definitive evidence that those steroids were indeed endogenous;
+      the kicker is that steroid synthesis (or conjugation if
+      exogenously sourced) follows the same pathways as xenobiotic
+      concentration and offload...
+    - There is no proof that there is an endocrine role in
+      reproduction - it doesn't mean we have proof to the contrary, but
+      it does mean that reproduction may not be mediated in the classic
+      way we understand for vertebrates.
+
+## 302
+
+- Built the working session schedule for class on Monday.
+
+- Created a template for the Project Scope submission to make it easier
+  for students to include all criteria and understand how those criteria
+  connect to one another.
+
+- Setup my notes for individual progress/ process check-ins during the
+  working session.
