@@ -8,7 +8,7 @@
 
 <meta name="dcterms.date" content="2026-11-25">
 
-<title>Loose Ends &amp; Looser Pants Preparation – Progress Makes a PhD</title>
+<title>Loose Ends &amp; Biomarkers – Progress Makes a PhD</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -210,7 +210,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Loose Ends &amp; Looser Pants Preparation</h1>
+<h1 class="title">Loose Ends &amp; Biomarkers</h1>
 </div>
 
 
@@ -237,13 +237,31 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="loose-ends">Loose Ends</h2>
 <ul>
 <li>Today was a task cleanup day. Wrapping any important communications, deliverables or updates to everyone!</li>
+<li>I held an <strong>optional</strong> class via Zoom</li>
 </ul>
 </section>
-<section id="looser-pants-prep" class="level2">
-<h2 class="anchored" data-anchor-id="looser-pants-prep">Looser Pants Prep</h2>
+<section id="biomarker-re-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="biomarker-re-analysis">Biomarker Re-analysis</h2>
 <ul>
-<li>The rest of day is dedicated to getting as much of tomorrow’s dished prepped or made as possible.</li>
+<li><p>I completed the analysis comparison between measured metrics with and without the outliers, and the analysis comparison across three different data transformations. The goal here was to compare results to the current standing results in the paper to ensure I didn’t make any other missteps.</p>
+<ul>
+<li>This was the result of rewriting the results section for the combined manuscript and noticing that pairwise comparisons and correlations were over-reported because I didn’t double check that I excluded the presence/ absence data that drove most of those statistically significant results.</li>
+<li>In true semi-spiraling behavior, I just re-ran and compared all of the choices I made to verify there was no other mistakes.</li>
+<li>The best part of this re-run is that I was able to develop a teaching module for statistics in field-collected data. It includes EDA, data cleaning, logging process and decisions (clearly and not in shorthand you won’t recognize later), a re-run of EDA and then the analyses decisions based on what the data requires - not what we want the data to do. My goal with that is to have a packaged, self-guided process available with a test data set so that undergrads can familiarize themselves with stats in practice.</li>
+</ul></li>
 </ul>
+<div class="quarto-figure quarto-figure-left">
+<figure class="figure">
+<p><img src="img/outlier_example.png" class="img-fluid figure-img"></p>
+<figcaption>The visualization of “outliers” created using 1.5xSD as the metric of determination.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-left">
+<figure class="figure">
+<p><img src="img/transformations_hist_p450 copy.png" class="img-fluid figure-img"></p>
+<figcaption>Example of possible transformations. If my skewed data cannot be ‘regular’ there is no reason to add another layer of complexity or mistake.</figcaption>
+</figure>
+</div>
 
 
 </section>

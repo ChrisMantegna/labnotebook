@@ -1,5 +1,5 @@
 ---
-title: "Loose Ends & Looser Pants Preparation"
+title: "Loose Ends & Biomarkers"
 date: 2026-11-25
 categories: 
 writing_words: 0
@@ -8,8 +8,37 @@ goal_progress:
 
 ## Loose Ends
 
-- Today was a task cleanup day. Wrapping any important communications, deliverables or updates to everyone!
+- Today was a task cleanup day. Wrapping any important communications,
+  deliverables or updates to everyone!
+- I held an **optional** class via Zoom
 
-## Looser Pants Prep
+## Biomarker Re-analysis
 
-- The rest of day is dedicated to getting as much of tomorrow's dished prepped or made as possible.
+- I completed the analysis comparison between measured metrics with and
+  without the outliers, and the analysis comparison across three
+  different data transformations. The goal here was to compare results
+  to the current standing results in the paper to ensure I didn't make
+  any other missteps.
+
+  - This was the result of rewriting the results section for the
+    combined manuscript and noticing that pairwise comparisons and
+    correlations were over-reported because I didn't double check that I
+    excluded the presence/ absence data that drove most of those
+    statistically significant results.
+  - In true semi-spiraling behavior, I just re-ran and compared all of
+    the choices I made to verify there was no other mistakes.
+  - The best part of this re-run is that I was able to develop a
+    teaching module for statistics in field-collected data. It includes
+    EDA, data cleaning, logging process and decisions (clearly and not
+    in shorthand you won't recognize later), a re-run of EDA and then
+    the analyses decisions based on what the data requires - not what we
+    want the data to do. My goal with that is to have a packaged,
+    self-guided process available with a test data set so that
+    undergrads can familiarize themselves with stats in practice.
+
+![The visualization of "outliers" created using 1.5xSD as the metric of
+determination.](img/outlier_example.png){fig-align="left"}
+
+![Example of possible transformations. If my skewed data cannot be
+'regular' there is no reason to add another layer of complexity or
+mistake.](img/transformations_hist_p450 copy.png){fig-align="left"}
