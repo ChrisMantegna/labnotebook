@@ -1,0 +1,44 @@
+---
+title: "Thanksgiving & Free Friday!"
+date: 2026-11-27
+categories: 
+writing_words: 0
+goal_progress:
+---
+
+## 11.26.26 - Thanksgiving
+
+- The only science done on 11.26 was done in the kitchen. Tastiest
+  science I've done all year.
+
+## Free Friday
+
+- A day without meetings means a day for uninterrupted working blocks.
+  Today's focus is on making progress on my goals for the month by
+  continuing to read and take notes for my exams (Goal 3), planning 302
+  lectures for next week's classes (Goal 2), and getting some writing
+  done on the combined manuscript (Goal 1). See this month's goals
+  [here](https://chrismantegna.github.io/labnotebook/weeklya/2026_1101/),
+  or my progress dashboard
+  [here](https://chrismantegna.github.io/labnotebook/dailylog.html).
+  - I started with 302 content (Goal 2) by finishing the basic slides
+    for the in-class content for Monday and Wednesday classes this week.
+    I also made a list of the content that I need to create or update to
+    support both classes. I will be building/ refining that in between
+    grading assignments over Saturday and Sunday.
+  - I shifted over to identifying what I would read and take notes on
+    for exams (Goal 3). I'm going to review the assigned chapters in the
+    Principles of Ecotox textbook and choose which two or three of the
+    14 total chapter sections assigned I want to tackle.
+  - For the manuscript (Goal 1), my goal for today is to pivot away from
+    methods and results (they're pretty solid) and get the introduction
+    past the outline and into full paragraphs for feedback from Steven
+    and Alison.
+
+## Goal Progress from the Plan Above
+
+- [x] Goal 2: Timely grading and content preparation
+
+- [ ] Goal 3: Chapters 1 - 1.7 and Chapters 2 - 2.5
+
+- [ ] Goal 1: Drafting the Introduction section
