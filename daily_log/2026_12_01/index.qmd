@@ -1,18 +1,24 @@
 ---
-title: "Closing My Knowledge Gaps"
-date: 2026-11-28
+title: "Setting Goals & Working the Plan"
+date: 2026-12-01
 categories: 
 writing_words: 0
 goal_progress:
 ---
 
-## Knowledge Gaps
+## Setting Goals
 
-- Going through the first two major sections of the Ecotox textbook, I
-  realized that I've simplified some of the concepts incorrectly. Mainly
-  things like the differences in PAHs - it isn't only the number of
-  carbon rings or the designation of high and low molecular weight,
-  there are some other properties I've been glossing over that are
-  crucial to the bigger picture understanding of why the ∑16 PAHs was
-  identified first and why the total of 42 PAHs are included in the
-  Mussel Watch program.
+- I started today's work by reviewing my November goal progress and
+  setting my December goals.
+
+## Working the Plan
+
+- Today's plan is to work through the following:
+
+- [ ] Set December goals and make a weekly working plan
+
+- [ ] Read and take notes on four of the papers Martha assigned (already
+  skimmed)
+
+- [ ] Write one connections post to link my current work with the
+  literature

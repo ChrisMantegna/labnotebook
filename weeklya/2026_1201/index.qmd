@@ -1,6 +1,6 @@
 ---
-title: November Goal Setting
-date: 2026-11-01 
+title: December Goal Setting
+date: 2026-12-01 
 page-layout: full
 title-block-banner: true
 format:
@@ -20,36 +20,39 @@ editor:
     wrap: 72
 ---
 
-![](img/aint_nobody.jpg){width="200"}
+# Writing and Writing Some More
 
-# “Ain’t Nobody Got Time for Dat”
+The theme of the month is more of a charge than a theme:
 
-The theme of the month is that if there is not a direct connection
-between my degree or teaching progress, I do not have time for it. Get
-somebody else to do it.
+"Inspiration exists, but it has to find you working" - Picasso.
 
-# October Goal Recap
+Since I've been struggling to put my own progress first, I need to be
+reminded that all of the ideas, thoughts and plans are worth the same
+thing as never having had a single one if I don't execute on them.
 
-I set three goals for October that will be adjusted and moving forward
-with me into November. I have broken down each goal into its milestones
-and briefly recapped the progress below.
+![](img/picasso.png){fig-align="center" width="500"}
+
+# November Goal Recap
+
+I set three goals for November, two of which that will be adjusted and
+moved forward with me into December. I have broken down each goal into
+its milestones and briefly recapped the progress below.
 
 ## Goal 1: BioMeth Manuscript to Steven and Alison
 
 - Goal milestone description: All written sections (n‎ = 5), figure
-  recreation and captioning, and supplementary file list development.\
-- Total number of milestones: 7\
+  recreation and captioning, and supplementary file list development.
+- Total number of milestones: 7
 - Milestones met: 1 (introduction drafted)
 
 ## Goal 2: Teaching 302
 
 - Goal milestone description: Learn material, develop and deliver
   lectures (n‎ = 8), grade within 48 hours (n=4), weekly canvas
-  improvement (n‎ = 4), meet with lubna for 1v1s, maintain office hours
-  (n=4) two times per week\
-- Total number of milestones: 20\
-- Milestones met: 18 (lubna, learn material, lectures-8, grades-2,
-  canvas-3, OH-3)
+  improvement (n‎ = 4), meet with Lubna for 1v1s, maintain office hours
+  (n=4) two times per week
+- Total number of milestones: 20
+- Milestones met: 20
 
 ## Goal 3: Degree Progress
 
@@ -58,77 +61,74 @@ and briefly recapped the progress below.
   schedule written exam, define expertise for each committee member
   (n=4), schedule 1v1’s for mid-nov to check-in (n=5), submit plan of
   study milestone to SAFS, schedule written exam for December 14-18 via
-  milestone form.\
-- Total number of milestones: 11\
-- Milestones met: 9.5 (committee, meeting, expertise, confirm moving to
-  writtens, 1v1s scheduled, Plan of Study under review)
+  milestone form.
+- Total number of milestones: 11
+- Milestones met: 11
 
-# October Reflection & Next Steps
+# November Reflection & Next Steps
 
-I made strong progress in both the teaching and degree progress goals,
-and significantly less in the manuscript goal. Both of the first goals
-require significantly more engagement and preparation with others to be
-completed, and I prioritized ‘unblocking’ the tasks or content others
-needed over the manuscript work.
+Again this month I made strong progress in both the teaching and degree
+progress goals, and significantly less in the manuscript goal. Both of
+the first goals require more engagement and preparation with others to
+be completed, and I continued to prioritize ‘unblocking’ the tasks or
+content others needed over the manuscript work.
 
 ### Goal 1: Manuscript Writing
 
-The manuscript progress is less than I anticipated and I believe that is
-because I spent too much time task switching between milestones. I have
-reworked the narrative arc - shifting the context around the methylation
-work from a ‘pilot’ to a planned extension, I’ve noted on the original
-figures for both manuscripts what can be enhanced, removed, or
-completely reworked, and I have a starting list for the supplement.
-While none of these alone complete their respective milestones, the
-progress is real. Moving forward, I have dedicated specific working
-blocks to each milestone, added them to my working calendar across
-November, and dropped a 2-week check-in reminder to myself to assess
-progress more regularly.
+The manuscript progress is similar to last month, slow and
+de-prioritized when time was tight. The change for this month is to
+break the milestones down into smaller chunks to make it more
+manageable.
 
 ### Goal 2: Teaching
 
-Since I am teaching the 302 content for the first time, I spent much
-more time understanding the material and developing lectures to ensure I
-am connecting the content to the larger learning objectives. After a
-month of engagement with the content and the class and my weekly
-meetings with Lubna, I feel solid in my understanding and delivery.
-Pivoting to November, I will not need to spend as much time on content
-or lecture building, so this goal will be adapted to reflect that
-change.
+I met the goal for November and did not create a new teaching goal in
+December. I am confident that the refinements I have noted for Canvas,
+the 'action items' from my weekly reflections (to myself), and the
+running list of lecture adjustments will help me prepare for winter
+quarter quickly over the break so I do not need to re-set this goal at
+the moment.
 
 ### Goal 3: Degree Milestone Progress
 
-This goal is perhaps the most ‘logistically’ defined goal of the group.
-Because there are specific departmental processes and timelines and
-faculty schedules are challenging, this is one I did not want to
-procrastinate on if I plan on graduating before the next century! While
-most milestones are completed, this goal will carry into November as a
-sub-goal of preparing for my written exam.
+I met the goal for November and have made adjustments to focus on exam
+preparation only.
 
 # November Goals
 
 ## Goal 1: BioMeth Manuscript to Steven and Alison
 
-- Goal milestone description: All written sections (n‎ = 5), figure
-  recreation and captioning (n=5), and supplementary file list
-  development and curation (n=2).\
-- Total number of milestones: 12\
-- Milestones met: 0
+- Adjusted for clarity moving into December. The original milestones
+  were too broad and made it easy to make progress without completing a
+  milestone which is tough.
+- Goal milestone description: Completed re-analysis of the index
+  comparisons and correlations (n=4), completed re-analysis of
+  methylation with attention to within-group differences (n=3), all
+  written sections drafted (n‎ = 5), figure recreation and captioning
+  (n=5), and supplementary file list development (n=2).
+  - Total number of milestones: 19
+  - Milestones met: 1 (results drafted)
 
-## Goal 2: Teaching 302
+## Goal 2: Mussel Exposure Experiment
 
-- Goal milestone description: Maintain grading within 48 hours (n=4),
-  weekly canvas improvement (n‎ = 4), meet with lubna for 1v1s (n=3), and
-  implement midterm eval suggestions for improvement (n=2)\
-- Total number of milestones: 12\
-- Milestones met: 0
+- Stand-up a lab based exposure experiment by acclimating the mussels in
+  December and then working through exposures in January.
+- Goal milestone description: Refining research question, hypothesis,
+  and measured metrics to clearly define necessary sample size per
+  metric (n = 4), pickup, tank setup and acclimation (n = 2) refine
+  research question, hypothesis, and measured metrics to clearly define
+  necessary sample size per metric (n = 4), clearly define sampling
+  timeline and supports (n = 2), connect with Penn Cove’s Jesse to
+  understand what he knows/ what can support this exp (n = 1), identify
+  items that need approval: supplies, costs, and timeline of receipt for
+  those items (n = 3)
+  - Total number of milestones: 16
+  - Milestones met: 0
 
-## Goal 3: Written Exam Preparation & Degree Progress
+## Goal 3: Exam Preparation 
 
-- Goal milestone description: Maintain weekly reading and writing plan
-  (n=8), make a weekly synthesis post to support the discipline
-  connections across my dissertation (n=4), submit plan of study
-  milestone to SAFS, schedule written exam for December 14-18 via
-  milestone form (n=2).\
-- Total number of milestones: 14\
-- Milestones met: 0
+- Goal milestone description: Maintain daily reading and writing plan
+  (n=13), and make at least two weekly synthesis posts to support the
+  discipline connections across my dissertation (n=2).
+  - Total number of milestones: 15
+  - Milestones met: 0
