@@ -1,0 +1,771 @@
+---
+title: "2026 November Daily Posts"
+date: "2026-11-01"
+toc: true
+page-layout: article
+format:
+  html:
+    df-print: paged
+---
+
+> This page compiles **_all_** daily posts for November 2026.
+
+
+### 2026-11-01 — November Set-up
+
+
+##### Post- SACNAS Sunday was a maintenance day that included the following:
+
+- [November goal
+  setting](https://chrismantegna.github.io/labnotebook/weekly/2026_1101/)
+  and October goal progress reflection
+- Researching hemolymph extraction techniques and related protocols and
+  assessment metrics
+- Setting up my lecture and lecture slides for tomorrow's class
+
+### 2026-11-02 — Conference Crud
+
+
+The perfect storm of no sleep, air travel and conference fun has left me
+with the crud; sick enough to make everything difficult, but not sick
+enough for anything but Tylenol and time to fix.
+
+##### Degree Milestone Progress
+
+- I completed the 5-slide summary of my completed and proposed
+  dissertation work for my GSR meeting tomorrow.
+
+### 2026-11-03 — Degree Milestones & Meetings
+
+
+##### Completed Work
+
+- I completed my scheduled meetings and those shifted from Monday
+- Submitted my Plan of Study to my committee for confirmation
+
+##### Degree Milestone Progress
+
+- Created my reading plan for physiology. I completed that plan by
+  inventorying what I have already read, curated what I believe is most
+  relevant, and brain dumping what I know and what kinds of questions I
+  believe I will need to be able to answer.
+- As I continue reading, I spend about 20 minutes a week asking myself
+  the following questions:
+  - What do I know?
+  - What do I want to know?
+  - How can I answer the questions about what I want to know?
+  - What questions do I have that require help or context beyond my
+    readings?
+- The benefit of this exercise is that I reinforce that I know more than
+  I think I do and talking through this same sequence helps me identify
+  knowledge gaps and departures from the main focus of my work.
+
+### 2026-11-04 — Teaching & Catching Up
+
+
+##### Teaching
+
+- I held office hours, class, and spent time preparing for the next
+  major course module
+
+Written Exam Prep
+
+- I continued building my reading and synthesis assessment.
+  - I created a setup for aquatic toxicology that mirrors the setup for
+    physiology.
+  - Additionally, I curated a list of content to discuss with Alison
+    next week.
+  - While doing that, I realized that some of my spinning was with what
+    to categorize papers and concepts that overlap, so I made my version
+    of a mindmap (an unhinged list with a few boxes and a spatially
+    stunted layout) where toxicology, physiology and epigenetics overlap
+    so that I am clear on my own knowledge gaps and where to ask
+    questions.
+
+### 2026-11-05 — Grading and Environmental Data
+
+
+##### Teaching
+
+- I dominantly caught up with grading and building rubrics for the
+  upcoming major deliverables through the end of the quarter.
+
+##### Environmental Data Integration
+
+- Reviewed the environmental data I received from the large EIM
+  downloads.
+  - First by adding the metadata to my running data dictionary. Part of
+    the review is to determine if the additional data is supportive of
+    my [current project](https://github.com/ChrisMantegna/mytilus_ec) or
+    if I need to put it to the side temporarily.
+
+### 2026-11-06 — Nothing but Mytilus
+
+
+##### Written Exam Prep
+
+- Today was a purely reading and writing day.
+- After reviewing my progress in the epigenetics readings and synthesis,
+  I added the remaining unread papers to my Google calendar reading
+  schedule, and then really dug into *Mytilus trossulus* biology across
+  organizational scales.
+
+### 2026-11-07 — Manuscript Focused
+
+
+##### Manuscript Writing
+
+- Started by re-familiarizing myself with where I left off on the
+  combined BioMeth manuscript.
+- First, I refined the Introduction setup to balance the biomarker
+  design and the methylation work to stop treating methylation like a
+  pilot- experiment based on feedback from Steven.
+- Second, I turned to the presentation of the results (to mirror the
+  narrative shift in the introduction), and assessed the high-level
+  takeaways.
+  - I shifted the results section to frame the results like a funnel:
+    geographic contaminant profiles and spatial analyses, reporting area
+    and site-level trends/ any significance, individual biomarker
+    results, the indices and then methylation.
+  - This framing sets the stage for the work, illustrates what could and
+    could not be answered at the larger reporting area/ site-level
+    scale, and then describes the individual sample responses and their
+    variability to reinforce the results outcomes in the geography.
+- Third, I detoured from the plan a bit to look further into a result
+  that felt inconsistent to me. My primary concern is that while I
+  separated the contaminant classes into presence/ absence and
+  concentration gradients for the spatial analyses, I cannot confirm
+  that I did that in the correlations or site-level comparisons.
+  - This is a problem because sites with heavy presence/ absence indices
+    will show false- positives for significant correlations.
+  - Looking at the repo, I made a note of questions that I need to
+    answer before I move forward with writing this section.
+- Finally, when looking through the repo, I noticed I left the worst
+  shorthand notes and comments on the values I imputed or removed before
+  creating the IBR.
+  - Before reviewing the correlations, I am going to go back and walk
+    through the data cleaning code and verify, clearly document, and
+    make any necessary adjustments.
+  - If that isn't a reminder to [**WRITE IT DOWN
+    CLEARLY**]{.underline} - not in shorthand, I do not know what is.
+
+### 2026-11-08 — Lab Notebook & Manuscript Writing
+
+
+I started the day by fixing some of my lab notebook structure issues.
+
+- I split my [weekly
+  wrap-ups](https://chrismantegna.github.io/labnotebook/weeklyupdates.html)
+  from my [monthly goals & advisor
+  meetings](https://chrismantegna.github.io/labnotebook/weeklya.html).
+
+- Fixed my [daily log
+  page](https://chrismantegna.github.io/labnotebook/dailylog.html) to
+  include a goals and word count progress dashboard with the help of
+  ChatGPT.
+
+- I thought I got the feed part corrected re: loading in the lab
+  channel, but I have to go back and see why that stopped.
+
+I transitioned from my notebook to building the lecture and in-class
+exercises for Monday's class.
+
+- I refined a single- annotation peer review exercise for students to
+  work together in clarifying some common mistakes.
+
+- I started grading the annotated bibliography submissions that aren't
+  due until 11:59p tonight.
+
+### 2026-11-09 — Class and Biomarkers
+
+
+302
+
+- Led class and held office hours
+
+- Updated participation grades and reviewed the in-class worksheets
+
+  - Based on the responses and the class-level feedback, I started
+    mocking up a FAQs page that goes into the lit review module.
+
+  - Continued grading the annotated bibliographies.
+
+Biomarkers
+
+- I ran the initial cleaned script for
+  [EDA](https://github.com/ChrisMantegna/mytilus_biomarkers) with
+  success, made notes on what I want to adjust and clearly documented
+  the result on the raw data. I didn't remove or transform any data for
+  this run.
+
+- The purpose of this is to clarify my outliers and/ or transformation
+  decisions that I did not clearly document the first time.
+
+- Next steps, replace all SOD values below the limit of quantification
+  (LOQ), and run it again. Any values below 0.025 will be replaced with
+  0.025 as standard practice is to replace with half of the test's
+  lowest limit; in this case, the Cayman SOD kit cannot reliably detect
+  below 0.05, and since all samples were run in duplicate with protein
+  quantification before assay prep, it is safe to determine that any
+  activity below the LOQ is not technical in source, but biological in
+  response.
+
+![Heavy skews in measured metrics makes for interesting analyses
+decisions.](monthly_img/2026_11/2026_11_09/img/raw_histograms.png){fig-align="left" width="1000"}
+
+![Q-Q Plots confirm what the histograms (above) hint at...
+strongly.](monthly_img/2026_11/2026_11_09/img/raw_qq_plots.png){fig-align="left" width="1000"}
+
+### 2026-11-10 — Ecotoxicology & Literature Review
+
+
+302
+
+- I completed the FAQs document and grading for the annotated
+  bibliography.
+
+Exam Prep
+
+- Alison and I met today to discuss and finish curating my reading list.
+  - She will be writing questions re: aquatic toxicology and
+    ecotoxicology.
+  - Amongst the existing literature, we agreed on several chapters from
+    the Principles of Ecotoxicology.
+
+![](monthly_img/2026_11/2026_11_10/img/ecotox.png){fig-align="left" width="400"}
+
+By the end of our meeting we determined that my knowledge should
+address:
+
+- Characteristics of PAHs, PCBs, and metals and their organism-impact
+  profiles (not great wording for what are they, what do they do in a
+  biological sense)
+
+- Oxidative stress mechanisms and manifestations
+
+- Biochemical responses including enzymatic activity and enzymatic
+  effects
+
+- Detoxification pathways, including how that scales through biological
+  scales, whole organism, and population or ecosystem-levels
+
+- Lab versus field based study mechanisms, limitations, anticipated
+  outcomes, and what each can or cannot predict re: organismal response.
+
+### 2026-11-11 — Skill Building & Grading
+
+
+Ecotoxicology
+
+- I spent the morning reviewing Section I and II of The Principles of
+  Ecotoxicology.
+
+  - Section I: Pollutants and Their Fate in Ecosystems. There are five
+    chapters that introduce organic versus inorganic pollutants, their
+    route into ecosystems, and their distribution within those
+    ecosystems. Most of this was review. I skipped the radioactive
+    isotopes since they are not applicable.
+
+  - Section II: Effects of Pollutants on Individual Organisms. There are
+    six chapters that cover testing, effects, and drills down on
+    biomarker types, responses and their role in ecosystem assessment.
+    Most of this was review, but I did flag spaces where I needed to
+    reinforce my understanding.
+
+Skill-Building
+
+- I turned my attention back to building resources that can be used
+  across each quarter re: teaching writing. I drafted super-generic
+  templates and setup a [Resources
+  page](https://chrismantegna.github.io/labnotebook/resources/) where
+  they will live rather than rebuilding or importing in Canvas each
+  quarter.
+
+  - Topic choice is based on the feedback I've received over different
+    courses and mentoring opportunities.
+
+  - The original layout looked like a textbook, so I used ChatGPT to
+    create a more visually streamlined and less daunting page. The css
+    for this was completely generated with AI based on my original lab
+    notebook css that I created.
+
+  - None of the text or written content is or will be generated by AI.
+
+ENVIR 100
+
+- I am giving the guest lecture on Friday, November 20th.
+
+  - I drafted my presentation and shared it with the lead professors so
+    that they were familiar with the content, how I'm using the readings
+    and feedback questions I submitted, and how I'm framing my work as
+    conservation.
+
+### 2026-11-12 — Conservation Ecology
+
+
+Martha Meeting
+
+- Martha and I discussed the scope of knowledge I should have for my
+  written exams along with my goals after graduation.
+
+  - She is writing my questions re: nearshore ecology and conservation
+    ecology.
+
+  - We covered contextualizing my work in broader conservation
+    applications, understanding what molecular work and 'big data' can
+    contribute to applied conservation, and how I'm dovetailing
+    molecular and physiological outcomes based on xenobiotic exposure.
+
+Degree Milestones
+
+- I completed my Plan of Study milestone.
+
+  - In alignment with the Graduate School, I can use more than the
+    earlier guidance on the cap of 9 FISH 700 credits. I will use 13
+    total FISH 700 credits to meet my complete credit requirement. I
+    have already met all graded and course credit requirements, Q SCI
+    482 is waived because I took it in undergrad, and my remaining unmet
+    category is in FISH 800 (dissertation) credits; that will be met
+    with Spring quarter enrollment.
+
+- I submitted the exam request for December 14-18, 2026.
+
+  - The only required signature is from Steven and he completed that
+    same day for me to upload to the Milestones Tracker.
+
+  - Sam and I already discussed meeting course requirement, so the only
+    thing left is to get it done!
+
+### 2026-11-13 — Reading, Grading & EDA
+
+
+Friday the 13th proved to be a productive reading day.
+
+- I started with a refresh- read of
+  [Ankley's](https://doi.org/10.1002/etc.34) (and 11 others in 2010) AOP
+  paper.
+
+- Moved to [Abdel-Shafy &
+  Mansour's](https://linkinghub.elsevier.com/retrieve/pii/S1110062114200237)
+  2016 PAH Review.
+
+- Closed with
+  [Damien's](https://linkinghub.elsevier.com/retrieve/pii/S0045653506006965)
+  (et al., 2007) Integrated Biomarker Response paper.
+
+  - My purpose was to get back into daily reading with concepts I am
+    already familiar with. This time, I'm reading for application to my
+    work, not only as background knowledge gain- which was the first
+    time I read each. Shifting purpose means a different critical
+    reading and note taking.
+
+I shifted to grading the Nature Essay Final Drafts
+
+- I'm about a third of the way through and will pick back up tomorrow to
+  have grades ready for release by Sunday night.
+
+Before returning to the biomarker re-analysis, I spent some time
+clarifying the methylation results I write previously.
+
+- I drafted the results fairly broadly, so I went back and asked myself
+  to answer these questions about each loci or each group (hypo- or
+  hyper- methylated):
+
+  - What is the molecular structure around the loci and what is the
+    potential biological outcome attached to it?
+
+  - If this specific loci is methylated in a gene, what do we think is
+    the biological result?
+
+- It feels pretty basic, but it was an on-ramp task to get back into the
+  thought and writing I need to complete to get this draft out.
+
+### 2026-11-14 — Guest Lecture & Other Tasks
+
+
+- I put time in on the ENVIR 100 presentation, developing my flow and
+  connections to the bigger course content.
+
+- I finally completed my CV update for the quarter and dismissed the
+  reminder I keep pushing back.
+
+- Personal tasks were the focus of the rest of the day.
+
+### 2026-11-15 — Cleaning Up the To-Do List
+
+
+I finally got through the first pass updates for the study resources pages. It is comprehensive enough to push to students for testing the usefulness and necessity of some of these pages.
+
+I built the lecture materials for Monday, and spent the rest of the day knocking out personal tasks.
+
+### 2026-11-16 — Class & Grading
+
+
+##### 302
+
+- Finished building the research workbook, delivered lecture and led an
+  in-class working session based on refining annotated bibliographies.
+
+- Held a 90-minute office hours session that was well attended (hence
+  the extended time) so that students could ask project-specific
+  questions.
+
+- Started grading the next assignment.
+
+- Shared the [Study
+  Resources](https://chrismantegna.github.io/labnotebook/resources/)
+  with them so that they can use it as a reference and provide me
+  feedback on how they're interacting with it so I can refine and
+  improve the resource.
+
+### 2026-11-17 — Committee & Collaborator Day
+
+
+##### Yellow Island
+
+- Ángel and I met to go over the planning and responsibilities for the
+  Yellow Island Projects completed this year and last. Since Ángel's
+  winters have more off-island time, he focuses on related projects.
+  This winter's focus is on getting the products out to our
+  collaborators and building the resource to share what we've been up to
+  the past few years.
+
+##### Physiology Prep w/ José
+- I met with José to go over my reading list and discuss knowledge
+  expectations for my exam. The focus is on physiology and reproduction,
+  with a primary goal of demonstrating my knowledge in what
+  physiological endpoints define a successful *Mytilus* phenotype, and
+  how contaminants impact crucial pathways in growth, maintenance, and
+  reproduction.
+
+- Generally, I should be able to write and diagram:
+
+  - Foundational biological systems of *Mytilus*, and how those systems
+    contribute to the successful growth and reproduction of each mussel.
+
+    - Including mechanisms of action, interaction, and control or
+      balance.
+
+  - Detailed knowledge of the biological systems at play to maintain
+    homeostasis, from cellular to organ system and back.
+
+  - Detailed understanding of the endocrine control of growth and
+    reproduction.
+
+  - Answer, with specificity, how mussels are being affected by
+    contaminant exposure; with a focus on PAHs, PCBs, metals, and
+    endocrine disruptors.
+
+### 2026-11-18 — Class & Zach's Defense
+
+
+##### 302
+
+- Held office hours and class.
+- Graded annotated bibliography Part II
+
+##### Lab
+
+- Today was Zach's defense!! So, I worked with Grace, Megan, and Kathleen to get the celebratory goodies and be prepared to support Zach during this milestone achievement.... 
+- He did GREAT! 
+
+### 2026-11-19 — 1v1's
+
+
+##### 302
+
+- Grading, grading and more grading
+- Prep for upcoming deliverables and working sessions next week
+
+##### Steven Meeting
+
+- Built an [overview
+  agenda](https://chrismantegna.github.io/labnotebook/weeklya/2026_1119/)
+  to share with Steven since our meeting was dominantly progress
+  updates.
+- Confirmed reading list and the status of the reading lists and
+  expectations of my committee members.
+- Steven confirmed the reading list from 510 and the focus of my
+  preparation for his questions.
+  - I should be able to communicate my understanding of the epigenetic
+    mechanisms and their integration, molecular methods/ tools for
+    workflows related to epigenetics, and where the data comes from and
+    what we can do with it.
+  - An overview of the [Foundational
+    Knowledge](https://robertslab.github.io/tusk/framework/conceptual-framework.html)
+    and Skills exists in our lab website documents.
+
+##### Julia Meeting
+
+- We caught up on current teaching and dissertation progress, discussed
+  some different framing for writing and higher-level problem solving,
+  and finally, we chatted through my dissertation timeline and
+  suggestions for planning and time management practices.
+
+### 2026-11-20 — Guest Lecturing & Complex Mussel Complexes
+
+
+##### Guest Lecture
+
+- For the second year I was invited to give a guest lecture in the ENVIR
+  100 class. It was an awesome opportunity to improve my large class
+  skills by applying what I learned lecturing this class last year.
+
+  - Since the class ranges between 200 - 350 students each quarter, it
+    certainly requires a different level of class content and engagement
+    skills than a 20+ person course.
+
+  - My talk was about marine conservation and the different ways we can
+    support, develop, or add to current efforts in the PNW marine
+    ecosystem. Absolutely a blast!
+
+![](monthly_img/2026_11/2026_11_20/img/presentation100.png){fig-align="center" width="600"}
+
+##### *Mytilus edulis* Complex
+
+- As I continue with my reworking of the combined manuscript, I allowed
+  myself a chance to take a detour into the world of the edulis complex.
+  - Three *Mytilus* species can (and do) regularly hybridize, and as a
+    result they are often referred to as the 'edulis complex' in broader
+    -omics studies. The big 3: edulis, galloprovincialis, and trossulus,
+    share habitat (trossulus is native to PNW waters and edulis and
+    gallos are introduced), share morphological characteristics so you
+    cannot reliably tell them apart visually, and their genetic ancestry
+    is a Pandora's box of overlap, heterozygosity, abundant gene copies
+    and significant presence/ absence genes (gallos are leading the pack
+    with this one).
+  - Because of this, and the differentially methlyated pathways we
+    found, I wanted to compare the NCBI reference genomes for each by
+    assessing size, scaffolds, annotations, and pure number of genes.
+    This line of inquiry is for my own curiosity while I think through
+    the reasons (beyond the processes that were in the gene list for
+    DMLs) for the response.
+  - With the help of [Sam's Lab
+    Notebook](https://robertslab.github.io/sams-notebook/), a couple of
+    my own dusty bash scripts, and ChatGPT, I created an initial
+    assessment pipeline to answer the question of if the three
+    references were comparable to support more significant downstream
+    investigation.
+    - All of the metadata for this (process and reference genomes) has
+      been kept separately in case I want to pursue further questions or
+      analyses.
+    - I compared the RefSeq endorsed references for all three and
+      double-checked that all had at least a chromosome-level assembly
+      and gene annotations since several of the marine mussels do not
+      have that at the moment.
+    - Question answered - there are three comparable references to
+      assess, sufficient metadata to explain sample integrity, and gene
+      annotations available for all three.
+  - Next, I wanted to see what the general differences were and
+    understand if they could be attributed to assembly or annotation.
+    - First pass look (plots below) seems pretty decent, so my next step
+      is to run the BUSCO QC process for each rather than relying on
+      truncated QC reports on the NCBI site for each.
+    - Since this is a 'support my thinking', not a 'create a new path'
+      project, I stopped here to make my writing notes, think about the
+      baseline reference comparison, and return to drafting.
+
+![](monthly_img/2026_11/2026_11_20/img/mytgenomecomparison.png){fig-align="left" width="800"}
+
+### 2026-11-21 — Reading & Plants
+
+
+##### Reading
+
+- I started the day with a refresh read of Eirin-Lopez & Putnam's
+  [*Marine Environmental
+  Epigenetics*](https://doi.org/10.1146/annurev- marine- 010318095114).
+  - It helped me shape my own questions and responses about the
+    limitations of my work to date and where I can apply foundational
+    concepts to support the development of a testable and relevant
+    definition of a successful mussel phenotype.
+- I moved over to the recent publication from [Litle et al.
+  (2026)](https://doi.org/10.1098/rspb.2026.2200) regarding extreme heat
+  survivability in mussels. This paper is from a known group of FHL
+  researchers, and the results are interesting.
+  - The physiological impact of the increased frequency of heatwaves was
+    the driver of this work. The researchers found that while habitat
+    (including micro-habitat) was a mitigation tool, body size of
+    mussels was also linked to survival.
+  - One of the big takeaways is that smaller mussels in the higher tidal
+    areas and larger mussels in the lower tidal areas seemed to be the
+    big winners.
+
+##### I spent the rest of the day doing plant maintenance in preparation for
+consistently cooler temps and a generally prettier house.
+
+### 2026-11-22 — Reading & 302 Prep
+
+
+##### Reading & Notes
+
+- Today's reading and synthesis note-taking started with the basics in
+  [Gosling's Marine
+  Mussels](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119293927).
+- I purposefully purchase this tome about a year ago and have been
+  grateful ever since.
+  - I started with reproduction - which endogenous and exogenous factors
+    influence and maintain reproductive states.
+  - Moved to a more process- specific note taking where my goal was to
+    breakdown the argument around the role of sex steroids in mussels
+    (or bivalves in general). Some of the high-level takeaways are:
+    - Progesterone, testosterone, estrone, androsterone,
+      androstenedione, 5⍺-dihydrotestosterone, 17𝛽-estradiol, and
+      3⍺-androstanediol have all been found in *M. edulis* tissues,
+      primarily in gonad (likely due to fat content).
+    - Progesterone and androsterone were found in the highest
+      concentrations, and those concentrations fluctuated with
+      seasonality and temporal place in the reproductive cycle.
+    - No definitive evidence that those steroids were indeed endogenous;
+      the kicker is that steroid synthesis (or conjugation if
+      exogenously sourced) follows the same pathways as xenobiotic
+      concentration and offload...
+    - There is no proof that there is an endocrine role in
+      reproduction - it doesn't mean we have proof to the contrary, but
+      it does mean that reproduction may not be mediated in the classic
+      way we understand for vertebrates.
+
+##### 302
+
+- Built the working session schedule for class on Monday.
+
+- Created a template for the Project Scope submission to make it easier
+  for students to include all criteria and understand how those criteria
+  connect to one another.
+
+- Setup my notes for individual progress/ process check-ins during the
+  working session.
+
+### 2026-11-23 — Class and Reproductive Rabbit holes
+
+
+##### 302
+
+- Held class, office hours and graded incoming assignments
+- Prep for upcoming Optional working session on 11.25 if students want
+  extra support
+
+##### Reproductive Rabbit holes
+
+- I started today's co-working block with Kristin working through the
+  [2012](http://dx.doi.org/10.1016/j.steroids.2012.08.009) and
+  [2013](http://dx.doi.org/10.1016/j.steroids.2012.11.006) Scott papers.
+  I skimmed them when José assigned them, but today was the day to
+  really dig in.
+  - Both papers are reviews of the role of sex steroids in bivalves
+    spanning from 1970 - 2012.
+  - Part I focuses on the occurrence of sex steroids, the source of
+    those occurrences, and the biosynthesis that has to take place for
+    bivalves to attain, store, and possibly use those steroids.
+  - Part II focuses what the potential involvement of sex steroids in
+    bivalve reproduction.
+  - Together, both parts identify completed field and lab research,
+    assess the robustness of findings, and offer some future research
+    directions.
+
+### 2026-11-24 — Nearshore Ecology & Extra Credit
+
+
+##### 302
+
+- I developed an extra credit assignment that synthesizes the skills learned across the quarter.
+- Completed some grading and comms for the class.
+
+##### Nearshore Ecology & Conservation
+
+- I touched base with Martha today to review some of the papers added and removed from my reading list. An additional line of focus is on the integration of multiple disciplines in conservation attitudes, inquiries, and collaborations.
+
+### 2026-11-25 — Loose Ends & Biomarkers
+
+
+##### Loose Ends
+
+- Today was a task cleanup day. Wrapping any important communications,
+  deliverables or updates to everyone!
+- I held an **optional** class via Zoom
+
+##### Biomarker Re-analysis
+
+- I completed the analysis comparison between measured metrics with and
+  without the outliers, and the analysis comparison across three
+  different data transformations. The goal here was to compare results
+  to the current standing results in the paper to ensure I didn't make
+  any other missteps.
+
+  - This was the result of rewriting the results section for the
+    combined manuscript and noticing that pairwise comparisons and
+    correlations were over-reported because I didn't double check that I
+    excluded the presence/ absence data that drove most of those
+    statistically significant results.
+  - In true semi-spiraling behavior, I just re-ran and compared all of
+    the choices I made to verify there was no other mistakes.
+  - The best part of this re-run is that I was able to develop a
+    teaching module for statistics in field-collected data. It includes
+    EDA, data cleaning, logging process and decisions (clearly and not
+    in shorthand you won't recognize later), a re-run of EDA and then
+    the analyses decisions based on what the data requires - not what we
+    want the data to do. My goal with that is to have a packaged,
+    self-guided process available with a test data set so that
+    undergrads can familiarize themselves with stats in practice.
+
+![The visualization of "outliers" created using 1.5xSD as the metric of
+determination.](monthly_img/2026_11/2026_11_25/img/outlier_example.png){fig-align="left"}
+
+![Example of possible transformations. If my skewed data cannot be
+'regular' there is no reason to add another layer of complexity or
+mistake.](monthly_img/2026_11/2026_11_25/img/transformations_hist_p450 copy.png){fig-align="left"}
+
+### 2026-11-27 — Thanksgiving & Free Friday!
+
+
+##### 11.26.26 - Thanksgiving
+
+- The only science done on 11.26 was done in the kitchen. Tastiest
+  science I've done all year.
+
+##### 11.27.26 - Free Friday
+
+- A day without meetings means a day for uninterrupted working blocks.
+  Today's focus is on making progress on my goals for the month by
+  continuing to read and take notes for my exams (Goal 3), planning 302
+  lectures for next week's classes (Goal 2), and getting some writing
+  done on the combined manuscript (Goal 1). See this month's goals
+  [here](https://chrismantegna.github.io/labnotebook/weeklya/2026_1101/),
+  or my progress dashboard
+  [here](https://chrismantegna.github.io/labnotebook/dailylog.html).
+  - I started with 302 content (Goal 2) by finishing the basic slides
+    for the in-class content for Monday and Wednesday classes this week.
+    I also made a list of the content that I need to create or update to
+    support both classes. I will be building/ refining that in between
+    grading assignments over Saturday and Sunday.
+  - I shifted over to identifying what I would read and take notes on
+    for exams (Goal 3). I'm going to review the assigned chapters in the
+    Principles of Ecotox textbook and choose which two or three of the
+    14 total chapter sections assigned I want to tackle.
+  - For the manuscript (Goal 1), my goal for today is to pivot away from
+    methods and results (they're pretty solid) and get the introduction
+    past the outline and into full paragraphs for feedback from Steven
+    and Alison.
+
+##### Goal Progress from the Plan Above
+
+- [x] Goal 2: Timely grading and content preparation
+
+- [ ] Goal 3: Chapters 1 - 1.7 and Chapters 2 - 2.5
+
+- [ ] Goal 1: Drafting the Introduction section
+
+### 2026-11-28 — Closing My Knowledge Gaps
+
+
+##### Knowledge Gaps
+
+- Going through the first two major sections of the Ecotox textbook, I
+  realized that I've simplified some of the concepts incorrectly. Mainly
+  things like the differences in PAHs - it isn't only the number of
+  carbon rings or the designation of high and low molecular weight,
+  there are some other properties I've been glossing over that are
+  crucial to the bigger picture understanding of why the ∑16 PAHs was
+  identified first and why the total of 42 PAHs are included in the
+  Mussel Watch program.
+

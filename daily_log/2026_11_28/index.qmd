@@ -1,0 +1,18 @@
+---
+title: "Closing My Knowledge Gaps"
+date: 2026-11-28
+categories: 
+writing_words: 0
+goal_progress:
+---
+
+## Knowledge Gaps
+
+- Going through the first two major sections of the Ecotox textbook, I
+  realized that I've simplified some of the concepts incorrectly. Mainly
+  things like the differences in PAHs - it isn't only the number of
+  carbon rings or the designation of high and low molecular weight,
+  there are some other properties I've been glossing over that are
+  crucial to the bigger picture understanding of why the ∑16 PAHs was
+  identified first and why the total of 42 PAHs are included in the
+  Mussel Watch program.
