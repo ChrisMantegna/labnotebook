@@ -15,9 +15,9 @@ goal_progress:
 
 - Today's plan is to work through the following:
 
-- [ ] Set December goals and make a weekly working plan
+- [x] Set December goals and make a weekly working plan
 
-- [ ] Read and take notes on four of the papers Martha assigned (already
+- [x] Read and take notes on four of the papers Martha assigned (already
   skimmed)
 
 - [ ] Write one connections post to link my current work with the
